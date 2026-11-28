@@ -92,11 +92,7 @@
   </picture>
 </p>
 
-<p align="center">
-  <a href="https://github.com/VishaliniSaravanan">
-    <img src="https://ghchart.rshah.org/00BFFF/VishaliniSaravanan" width="100%" alt="Contribution graph" title="View my contributions on GitHub" />
-  </a>
-</p>
+
 ---
 
 ## 🌐 Connect
