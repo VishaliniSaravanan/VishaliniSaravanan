@@ -87,18 +87,15 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=VishaliniSaravanan&theme=tokyonight&hide_border=true&border_radius=12">
-    <img src="https://streak-stats.demolab.com?user=VishaliniSaravanan&theme=default&hide_border=true&border_radius=12" alt="GitHub streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=VishaliniSaravanan&theme=tokyonight&hide_border=true&border_radius=12&v=3">
+    <img src="https://streak-stats.demolab.com?user=VishaliniSaravanan&theme=default&hide_border=true&border_radius=12&v=3" alt="GitHub streak" />
   </picture>
 </p>
-
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VishaliniSaravanan/VishaliniSaravanan/output/snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/VishaliniSaravanan/VishaliniSaravanan/output/snake.svg" alt="Contribution graph" width="100%">
-  </picture>
+  <img src="https://ghchart.rshah.org/00BFFF/VishaliniSaravanan" width="100%" alt="Contribution graph" />
 </p>
+
 ---
 
 ## 🌐 Connect
