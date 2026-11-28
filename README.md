@@ -92,13 +92,13 @@
   </picture>
 </p>
 
+
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=VishaliniSaravanan&theme=tokyo-night&hide_border=true&area=true">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=VishaliniSaravanan&theme=github-light&hide_border=true&area=true" width="100%" alt="Contribution graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VishaliniSaravanan/VishaliniSaravanan/output/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/VishaliniSaravanan/VishaliniSaravanan/output/snake.svg" alt="Contribution graph" width="100%">
   </picture>
 </p>
-
 ---
 
 ## 🌐 Connect
